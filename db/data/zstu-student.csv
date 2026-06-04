@@ -1,0 +1,6 @@
+stuid,stuname,age,gender,skills,status
+123e4567-e89b-12d3-a456-426614174001,Ravi Kumar,24,Male,ABAP,true
+123e4567-e89b-12d3-a456-426614174002,Priya Sharma,22,Female,SAPUI5,true
+123e4567-e89b-12d3-a456-426614174003,Karthik Reddy,26,Male,CAPM,false
+123e4567-e89b-12d3-a456-426614174004,Sneha Patel,23,Female,Fiori,true
+123e4567-e89b-12d3-a456-426614174005,Arjun Verma,25,Male,BTP,false
